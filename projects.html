@@ -33,7 +33,7 @@
                 <ul class = "nav-items">
                     <li>
                         <a href = "index.html">Home</a>
-                    </lix>
+                    </li>
                     <li>
                         <a href = "projects.html">Projects</a>
                     </li>
@@ -69,55 +69,60 @@
                         Here are some of the projects I've built.
                     </p>
                 </div>
-                <div class = "canvas-cover secondary-cover">
-                    <h1 class = "cover-header">School</h1>
-                    <div class = "showcase-container">
-                        <div class = "showcase-card">
-                            <h1 class = "card-title title-emphasis">UB SEDS Avionics Firmware</h1>
-                            <img src = "assets/avionicsbay2.jpg">
-                        </div>
-                        <div class = "showcase-card">
-                            <h1 class = "card-title">FIRST Robotics Competition</h1>
-                            <img src = "assets/robot2.jpg">
-                        </div>
+                <section class="canvas-cover secondary-cover">
+                    <h2 class="cover-header">Recent</h2>
+                    <div class="showcase-container">
+                        <button class="showcase-card project-card" type="button" data-project="foethumbnail" aria-haspopup="dialog" aria-label="View details for Fate of Exodus">
+                            <span class="card-title title-emphasis">Fate of Exodus</span>
+                            <img src="assets/foethumbnail.PNG" alt="Fate of Exodus project preview" loading="lazy">
+                        </button>
+                        <button class="showcase-card project-card" type="button" data-project="avionicsbay2" aria-haspopup="dialog" aria-label="View details for UB SEDS Avionics Firmware">
+                            <span class="card-title title-emphasis">UB SEDS Avionics Firmware</span>
+                            <img src="assets/avionicsbay2.jpg" alt="UB SEDS Avionics Firmware project preview" loading="lazy">
+                        </button>
+                        <button class="showcase-card project-card" type="button" data-project="robot2" aria-haspopup="dialog" aria-label="View details for FIRST Robotics Competition">
+                            <span class="card-title">FIRST Robotics Competition</span>
+                            <img src="assets/robot2.jpg" alt="FIRST Robotics Competition project preview" loading="lazy">
+                        </button>
+                        <button class="showcase-card project-card" type="button" data-project="planegame" aria-haspopup="dialog" aria-label="View details for Three.js Plane Game">
+                            <span class="card-title">Three.js Plane Game</span>
+                            <img src="assets/planegame.PNG" alt="Three.js Plane Game project preview" loading="lazy">
+                        </button>
                     </div>
-                </div>
-                <div class = "canvas-cover secondary-cover">
-                    <h1 class = "cover-header">Personal</h1>
-                    <div class = "showcase-container">
-                        <div class = "showcase-card">
-                            <h1 class = "card-title title-emphasis">Fate of Exodus</h1>
-                            <a href = "https://www.roblox.com/games/5477980027/Fate-of-Exodus" target = "_blank" rel = "noopener noreferrer">
-                                <img src = "assets/foethumbnail.PNG">
-                            </a>
-                        </div>
-                        <a class = "link-wrap" href = "https://www.youtube.com/watch?v=cL9GHcJ6FrU" target = "_blank" rel = "noopener noreferrer">
-                            <div class = "showcase-card">
-                                <h1 class = "card-title">SAT Collision Detection With Three.js</h1>
-                                    <img src = "assets/collisionDetection.PNG">
-                            </div>
-                        </a>
-                        <div class = "showcase-card">
-                            <h1 class = "card-title">Three.js Plane Game</h1>
-                            <img src = "assets/planegame.PNG">
-                        </div>
-                        <div class = "showcase-card">
-                            <h1 class = "card-title">Multiplayer Shooter</h1>
-                            <img src = "assets/topdownshooter.PNG">
-                        </div>
-                        <div class = "showcase-card">
-                            <h1 class = "card-title">Fortress Warfare</h1>
-                            <a href = "https://www.roblox.com/games/2593053649/Fortress-Warfare" target = "_blank" rel = "noopener noreferrer">
-                                <img src = "assets/FortressWarfarethumb.PNG">
-                            </a>
-                        </div>
-                        <div class = "showcase-card">
-                            <h1 class = "card-title">The Great Castle Bombing</h1>
-                            <a href = "https://www.roblox.com/games/1320789304/The-Great-Castle-Bombing" target = "_blank" rel = "noopener noreferrer">
-                                <img src = "assets/castleBombing.png">
-                            </a>
-                        </div>
+                </section>
+                <section class="canvas-cover secondary-cover">
+                    <h2 class="cover-header">All Projects</h2>
+                    <div class="showcase-container">
+                        <button class="showcase-card project-card" type="button" data-project="collisionDetection" aria-haspopup="dialog" aria-label="View details for SAT Collision Detection With Three.js">
+                            <span class="card-title">SAT Collision Detection With Three.js</span>
+                            <img src="assets/collisionDetection.PNG" alt="SAT Collision Detection With Three.js project preview" loading="lazy">
+                        </button>
+                        <button class="showcase-card project-card" type="button" data-project="FortressWarfarethumb" aria-haspopup="dialog" aria-label="View details for Fortress Warfare">
+                            <span class="card-title">Fortress Warfare</span>
+                            <img src="assets/FortressWarfarethumb.PNG" alt="Fortress Warfare project preview" loading="lazy">
+                        </button>
+                        <button class="showcase-card project-card" type="button" data-project="topdownshooter" aria-haspopup="dialog" aria-label="View details for Multiplayer Shooter">
+                            <span class="card-title">Multiplayer Shooter</span>
+                            <img src="assets/topdownshooter.PNG" alt="Multiplayer Shooter project preview" loading="lazy">
+                        </button>
+                        <button class="showcase-card project-card" type="button" data-project="castleBombing" aria-haspopup="dialog" aria-label="View details for The Great Castle Bombing">
+                            <span class="card-title">The Great Castle Bombing</span>
+                            <img src="assets/castleBombing.png" alt="The Great Castle Bombing project preview" loading="lazy">
+                        </button>
                     </div>
+                </section>
+                <div class="project-overlay" id="project-overlay" hidden>
+                    <div class="project-backdrop"></div>
+                    <section class="project-dialog" role="dialog" aria-modal="true" aria-labelledby="project-dialog-title" aria-describedby="project-dialog-description" tabindex="-1">
+                        <button class="project-close" type="button" aria-label="Close project details">&times;</button>
+                        <h2 id="project-dialog-title"></h2>
+                        <img id="project-dialog-image" alt="">
+                        <p class="project-date" id="project-dialog-date"></p>
+                        <h3>Description</h3>
+                        <p id="project-dialog-description"><span id="project-dialog-description-text"></span> <a id="project-dialog-link" target="_blank" rel="noopener noreferrer" hidden>View project ↗</a></p>
+                        <h3>Technologies</h3>
+                        <p id="project-dialog-technologies"></p>
+                    </section>
                 </div>
             </div>
         </div>
@@ -125,5 +130,6 @@
         <!--JS-->
         <script src = "js/useful.js"></script>
         <script src = "js/circle-background.js"></script>
+        <script src = "js/projects.js"></script>
     </body>
 </html>
