@@ -1,5 +1,11 @@
 // Edit project descriptions, implementation details, dates, and links here.
 const projectDetails = {
+    opticWithRangefinder: {
+        description: '',
+        implementationDetails: '',
+        date: '',
+        link: ''
+    },
     ubnlPipSat: {
         description: 
             'PIP-SAT is a project by the University at Buffalo Nanosatellite Laboratory to develop a 3U cubesat designed ' +
