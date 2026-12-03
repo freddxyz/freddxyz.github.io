@@ -1,5 +1,11 @@
 // Edit project descriptions, implementation details, dates, and links here.
 const projectDetails = {
+    opticWithRangefinder: {
+        description: 'Optical device that combines a laser rangefinder with an IMU to provide accurate targeting at any distance or orientation. ',
+        implementationDetails: '100mm focal length plano convex lens from EISCO used as the collimator, plus an acrylic combiner. 940nm IR Rangefinder ~30m range with UART. ESP32 main computer with wifi OTA updates while the device is assembled. I tested multiple films / coatings for the combiner to try to minimize reflections while getting the best clarity out of the display.',
+        date: '2025',
+        link: ''
+    },
     ubnlPipSat: {
         description: 
             'PIP-SAT is a project by the University at Buffalo Nanosatellite Laboratory to develop a 3U cubesat designed ' +
@@ -10,7 +16,7 @@ const projectDetails = {
         link: ''
     },
     goalsTrackerBwt: {
-        description: 'Project ATD (Anti Tech Debt) is a goals tracker designed around the idea that leaving small task undone causes casdading effects that hurt your long term goals. While building a task-management app is a cliché, ATD provides comprehensive insights and analytics, along with a dynamic task scheduler that helps you get back on track quickly when you fall behind. In popular apps like Todoist, your schedule falls apart when you forget to maintain it regularly.',
+        description: 'Project ATD (Anti Tech Debt) is a goals tracker designed around the idea that leaving small task undone causes casdading effects that hurt your long term goals. While building a task-management app is a cliche, ATD provides comprehensive insights and analytics, along with a dynamic task scheduler that helps you get back on track quickly when you fall behind. In popular apps like Todoist, your schedule falls apart when you forget to maintain it regularly.',
         implementationDetails: 'React + TypeScript frontend, with Node.js backend and SQLite database. Self-hosted LLM API for filling out task fields with natural language input.',
         date: '2026-Present',
         link: ''

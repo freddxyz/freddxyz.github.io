@@ -2,11 +2,12 @@ const overlay = document.getElementById('project-overlay');
 const dialog = overlay.querySelector('.project-dialog');
 const closeButton = overlay.querySelector('.project-close');
 let opener = null;
+let modalHistoryEntry = false;
 
-function openProject(card) {
+function openProject(card, animate = true) {
     const details = projectDetails[card.dataset.project];
     if (!details) return;
-    opener = card;
+    opener = animate ? card : null;
     dialog.classList.toggle('highlighted-dialog', Boolean(card.closest('.highlighted-projects')));
     document.getElementById('project-dialog-title').textContent = card.querySelector('.card-title').textContent;
     document.getElementById('project-dialog-date').textContent = details.date;
@@ -22,7 +23,7 @@ function openProject(card) {
     document.body.classList.add('project-modal-open');
     closeButton.focus();
 
-    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    if (animate && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
         const from = card.getBoundingClientRect();
         const to = dialog.getBoundingClientRect();
         const offsetX = from.left + from.width / 2 - (to.left + to.width / 2);
@@ -41,13 +42,41 @@ function openProject(card) {
     }
 }
 
-function closeProject() {
+function hideProject() {
     overlay.hidden = true;
     document.body.classList.remove('project-modal-open');
-    if (opener) opener.focus();
+    if (opener) opener.focus({ preventScroll: true });
+    opener = null;
 }
 
-document.querySelectorAll('.project-card').forEach(card => card.addEventListener('click', () => openProject(card)));
+function syncProjectFromUrl() {
+    const projectId = window.location.hash.slice(1);
+    const card = [...document.querySelectorAll('.project-card')]
+        .find(candidate => candidate.dataset.project === projectId);
+    modalHistoryEntry = Boolean(card && window.history.state?.projectModal);
+    if (card) openProject(card, false);
+    else hideProject();
+}
+
+function closeProject() {
+    if (modalHistoryEntry) {
+        window.history.back();
+    } else {
+        const url = new URL(window.location.href);
+        url.hash = '';
+        window.history.replaceState(null, '', url);
+        hideProject();
+    }
+}
+
+document.querySelectorAll('.project-card').forEach(card => card.addEventListener('click', () => {
+    window.history.pushState({ projectModal: true }, '', `#${encodeURIComponent(card.dataset.project)}`);
+    modalHistoryEntry = true;
+    openProject(card);
+}));
+window.addEventListener('popstate', syncProjectFromUrl);
+window.addEventListener('hashchange', syncProjectFromUrl);
+syncProjectFromUrl();
 closeButton.addEventListener('click', closeProject);
 overlay.querySelector('.project-backdrop').addEventListener('click', closeProject);
 document.addEventListener('keydown', event => {
