@@ -33,7 +33,7 @@
                 <ul class = "nav-items">
                     <li>
                         <a href = "index.html">Home</a>
-                    </lix>
+                    </li>
                     <li>
                         <a href = "projects.html">Projects</a>
                     </li>
@@ -63,61 +63,128 @@
             </nav>
             <div class = "page-content">
                 <div class = "canvas-container circle-background" aria-hidden = "true"></div>
-                <div class = "canvas-cover primary-cover">
-                    <h1 class = "cover-header main">My Projects</h1>
-                    <p>
-                        Here are some of the projects I've built.
-                    </p>
-                </div>
-                <div class = "canvas-cover secondary-cover">
-                    <h1 class = "cover-header">School</h1>
-                    <div class = "showcase-container">
-                        <div class = "showcase-card">
-                            <h1 class = "card-title title-emphasis">UB SEDS Avionics Firmware</h1>
-                            <img src = "assets/avionicsbay2.jpg">
-                        </div>
-                        <div class = "showcase-card">
-                            <h1 class = "card-title">FIRST Robotics Competition</h1>
-                            <img src = "assets/robot2.jpg">
-                        </div>
+                <div class="content-layout">
+                    <div class = "canvas-cover primary-cover">
+                        <h1 class = "cover-header main">My Projects</h1>
                     </div>
+                    <section class="canvas-cover secondary-cover card-section highlighted-projects featured-work">
+                        <h2 class="cover-header">Featured Work</h2>
+                        <div class="showcase-container">
+                            <button class="showcase-card project-card" type="button" data-project="ubnlPipSat" aria-haspopup="dialog" aria-label="View details for UBNL PIP-SAT">
+                                <span class="project-card-heading">
+                                    <span class="card-title">UBNL PIP-SAT</span>
+                                    <span class="project-categories">
+                                        <span class="project-category">Embedded</span>
+                                    </span>
+                                </span>
+                                <img src="assets/ubnl-pip-sat.png" alt="UBNL PIP-SAT satellite project preview" loading="lazy">
+                            </button>
+                            <button class="showcase-card project-card" type="button" data-project="avionicsbay2" aria-haspopup="dialog" aria-label="View details for UB SEDS Avionics Firmware">
+                                <span class="project-card-heading">
+                                    <span class="card-title">UB SEDS Avionics Firmware</span>
+                                    <span class="project-categories">
+                                        <span class="project-category">Embedded</span>
+                                    </span>
+                                </span>
+                                <img src="assets/avionicsbay2.jpg" alt="UB SEDS Avionics Firmware project preview" loading="lazy">
+                            </button>
+                            <button class="showcase-card project-card" type="button" data-project="foethumbnail" aria-haspopup="dialog" aria-label="View details for Fate of Exodus">
+                                <span class="project-card-heading">
+                                    <span class="card-title">Fate of Exodus</span>
+                                    <span class="project-categories">
+                                        <span class="project-category">Game</span>
+                                    </span>
+                                </span>
+                                <img src="assets/foethumbnail.PNG" alt="Fate of Exodus project preview" loading="lazy">
+                            </button>
+                            <button class="showcase-card project-card" type="button" data-project="goalsTrackerBwt" aria-haspopup="dialog" aria-label="View details for Goals Tracker (Project BWT)">
+                                <span class="project-card-heading">
+                                    <span class="card-title">Project ATD (Goals Tracker)</span>
+                                    <span class="project-categories">
+                                        <span class="project-category">Web</span>
+                                    </span>
+                                </span>
+                                <img src="assets/goals-tracker-project-bwt.png" alt="Goals Tracker (Project BWT) dashboard preview" loading="lazy">
+                            </button>
+                        </div>
+                    </section>
+                    <section class="canvas-cover secondary-cover card-section more-projects">
+                        <h2 class="cover-header">More Projects</h2>
+                        <div class="showcase-container">
+                            <button class="showcase-card project-card" type="button" data-project="planegame" aria-haspopup="dialog" aria-label="View details for Three.js Plane Game">
+                                <span class="project-card-heading">
+                                    <span class="card-title">Three.js Plane Game</span>
+                                    <span class="project-categories">
+                                        <span class="project-category">Web</span>
+                                        <span class="project-category">Game</span>
+                                    </span>
+                                </span>
+                                <img src="assets/planegame.PNG" alt="Three.js Plane Game project preview" loading="lazy">
+                            </button>
+                            <button class="showcase-card project-card" type="button" data-project="collisionDetection" aria-haspopup="dialog" aria-label="View details for SAT Collision Detection With Three.js">
+                                <span class="project-card-heading">
+                                    <span class="card-title">SAT Collision Detection With Three.js</span>
+                                    <span class="project-categories">
+                                        <span class="project-category">Web</span>
+                                        <span class="project-category">Game</span>
+                                    </span>
+                                </span>
+                                <img src="assets/collisionDetection.PNG" alt="SAT Collision Detection With Three.js project preview" loading="lazy">
+                            </button>
+                            <button class="showcase-card project-card" type="button" data-project="topdownshooter" aria-haspopup="dialog" aria-label="View details for Multiplayer Shooter">
+                                <span class="project-card-heading">
+                                    <span class="card-title">Multiplayer Shooter</span>
+                                    <span class="project-categories">
+                                        <span class="project-category">Web</span>
+                                        <span class="project-category">Game</span>
+                                    </span>
+                                </span>
+                                <img src="assets/topdownshooter.PNG" alt="Multiplayer Shooter project preview" loading="lazy">
+                            </button>
+                            <button class="showcase-card project-card" type="button" data-project="FortressWarfarethumb" aria-haspopup="dialog" aria-label="View details for Fortress Warfare">
+                                <span class="project-card-heading">
+                                    <span class="card-title">Fortress Warfare</span>
+                                    <span class="project-categories">
+                                        <span class="project-category">Game</span>
+                                    </span>
+                                </span>
+                                <img src="assets/FortressWarfarethumb.PNG" alt="Fortress Warfare project preview" loading="lazy">
+                            </button>
+                            <button class="showcase-card project-card" type="button" data-project="castleBombing" aria-haspopup="dialog" aria-label="View details for The Great Castle Bombing">
+                                <span class="project-card-heading">
+                                    <span class="card-title">The Great Castle Bombing</span>
+                                    <span class="project-categories">
+                                        <span class="project-category">Game</span>
+                                    </span>
+                                </span>
+                                <img src="assets/castleBombing.png" alt="The Great Castle Bombing project preview" loading="lazy">
+                            </button>
+                            <button class="showcase-card project-card" type="button" data-project="robot2" aria-haspopup="dialog" aria-label="View details for FIRST Robotics Competition">
+                                <span class="project-card-heading">
+                                    <span class="card-title">FIRST Robotics Competition</span>
+                                    <span class="project-categories">
+                                        <span class="project-category">Robotics</span>
+                                    </span>
+                                </span>
+                                <img src="assets/robot2.jpg" alt="FIRST Robotics Competition project preview" loading="lazy">
+                            </button>
+                        </div>
+                    </section>
                 </div>
-                <div class = "canvas-cover secondary-cover">
-                    <h1 class = "cover-header">Personal</h1>
-                    <div class = "showcase-container">
-                        <div class = "showcase-card">
-                            <h1 class = "card-title title-emphasis">Fate of Exodus</h1>
-                            <a href = "https://www.roblox.com/games/5477980027/Fate-of-Exodus" target = "_blank" rel = "noopener noreferrer">
-                                <img src = "assets/foethumbnail.PNG">
-                            </a>
+                <div class="project-overlay" id="project-overlay" hidden>
+                    <div class="project-backdrop"></div>
+                    <section class="project-dialog" role="dialog" aria-modal="true" aria-labelledby="project-dialog-title" aria-describedby="project-dialog-description" tabindex="-1">
+                        <button class="project-close" type="button" aria-label="Close project details">&times;</button>
+                        <h2 id="project-dialog-title"></h2>
+                        <img id="project-dialog-image" alt="">
+                        <div class="project-description-heading">
+                            <h3>Description</h3>
+                            <span class="project-date" id="project-dialog-date"></span>
                         </div>
-                        <a class = "link-wrap" href = "https://www.youtube.com/watch?v=cL9GHcJ6FrU" target = "_blank" rel = "noopener noreferrer">
-                            <div class = "showcase-card">
-                                <h1 class = "card-title">SAT Collision Detection With Three.js</h1>
-                                    <img src = "assets/collisionDetection.PNG">
-                            </div>
-                        </a>
-                        <div class = "showcase-card">
-                            <h1 class = "card-title">Three.js Plane Game</h1>
-                            <img src = "assets/planegame.PNG">
-                        </div>
-                        <div class = "showcase-card">
-                            <h1 class = "card-title">Multiplayer Shooter</h1>
-                            <img src = "assets/topdownshooter.PNG">
-                        </div>
-                        <div class = "showcase-card">
-                            <h1 class = "card-title">Fortress Warfare</h1>
-                            <a href = "https://www.roblox.com/games/2593053649/Fortress-Warfare" target = "_blank" rel = "noopener noreferrer">
-                                <img src = "assets/FortressWarfarethumb.PNG">
-                            </a>
-                        </div>
-                        <div class = "showcase-card">
-                            <h1 class = "card-title">The Great Castle Bombing</h1>
-                            <a href = "https://www.roblox.com/games/1320789304/The-Great-Castle-Bombing" target = "_blank" rel = "noopener noreferrer">
-                                <img src = "assets/castleBombing.png">
-                            </a>
-                        </div>
-                    </div>
+                        <p id="project-dialog-description"><span id="project-dialog-description-text"></span> <a id="project-dialog-link" class="link-in-text" target="_blank" rel="noopener noreferrer" hidden>View project</a></p>
+                        <h3 class="project-implementation-heading">Implementation Details</h3>
+                        <p id="project-dialog-implementation-details"></p>
+                    </section>
                 </div>
             </div>
         </div>
@@ -125,5 +192,7 @@
         <!--JS-->
         <script src = "js/useful.js"></script>
         <script src = "js/circle-background.js"></script>
+        <script src = "js/project-data.js"></script>
+        <script src = "js/projects.js"></script>
     </body>
 </html>
