@@ -1,17 +1,3 @@
-const placeholder = 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.';
-const projectDetails = {
-    ubnlPipSat: { date: '2025-Present', link: '' },
-    goalsTrackerBwt: { date: '2026-Present', link: '' },
-    avionicsbay2: { date: '2024-2025', link: '' },
-    robot2: { date: '2022-2024', link: '' },
-    foethumbnail: { date: '2020-Present', link: 'https://www.roblox.com/games/5477980027/Fate-of-Exodus' },
-    collisionDetection: { date: '2021', link: 'https://www.youtube.com/watch?v=cL9GHcJ6FrU' },
-    planegame: { date: '2022', link: '' },
-    topdownshooter: { date: '2020', link: '' },
-    FortressWarfarethumb: { date: '2018-2021', link: 'https://www.roblox.com/games/2593053649/Fortress-Warfare' },
-    castleBombing: { date: '2018', link: 'https://www.roblox.com/games/1320789304/The-Great-Castle-Bombing' }
-};
-
 const overlay = document.getElementById('project-overlay');
 const dialog = overlay.querySelector('.project-dialog');
 const closeButton = overlay.querySelector('.project-close');
@@ -24,8 +10,8 @@ function openProject(card) {
     dialog.classList.toggle('highlighted-dialog', Boolean(card.closest('.highlighted-projects')));
     document.getElementById('project-dialog-title').textContent = card.querySelector('.card-title').textContent;
     document.getElementById('project-dialog-date').textContent = details.date;
-    document.getElementById('project-dialog-description-text').textContent = placeholder;
-    document.getElementById('project-dialog-technologies').textContent = '';
+    document.getElementById('project-dialog-description-text').textContent = details.description;
+    document.getElementById('project-dialog-implementation-details').textContent = details.implementationDetails;
     const image = document.getElementById('project-dialog-image');
     image.src = card.querySelector('img').src;
     image.alt = card.querySelector('img').alt;

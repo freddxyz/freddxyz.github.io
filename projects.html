@@ -77,7 +77,7 @@
                             <img src="assets/ubnl-pip-sat.png" alt="UBNL PIP-SAT satellite project preview" loading="lazy">
                         </button>
                         <button class="showcase-card project-card" type="button" data-project="goalsTrackerBwt" aria-haspopup="dialog" aria-label="View details for Goals Tracker (Project BWT)">
-                            <span class="card-title title-emphasis">Goals Tracker (Project BWT)</span>
+                            <span class="card-title title-emphasis">Project ATD (Goals Tracker)</span>
                             <img src="assets/goals-tracker-project-bwt.png" alt="Goals Tracker (Project BWT) dashboard preview" loading="lazy">
                         </button>
                         <button class="showcase-card project-card" type="button" data-project="foethumbnail" aria-haspopup="dialog" aria-label="View details for Fate of Exodus">
@@ -125,11 +125,13 @@
                         <button class="project-close" type="button" aria-label="Close project details">&times;</button>
                         <h2 id="project-dialog-title"></h2>
                         <img id="project-dialog-image" alt="">
-                        <p class="project-date" id="project-dialog-date"></p>
-                        <h3>Description</h3>
+                        <div class="project-description-heading">
+                            <h3>Description</h3>
+                            <span class="project-date" id="project-dialog-date"></span>
+                        </div>
                         <p id="project-dialog-description"><span id="project-dialog-description-text"></span> <a id="project-dialog-link" target="_blank" rel="noopener noreferrer" hidden>View project ↗</a></p>
-                        <h3>Technologies</h3>
-                        <p id="project-dialog-technologies"></p>
+                        <h3 class="project-implementation-heading">Implementation Details</h3>
+                        <p id="project-dialog-implementation-details"></p>
                     </section>
                 </div>
             </div>
@@ -138,6 +140,7 @@
         <!--JS-->
         <script src = "js/useful.js"></script>
         <script src = "js/circle-background.js"></script>
+        <script src = "js/project-data.js"></script>
         <script src = "js/projects.js"></script>
     </body>
 </html>
