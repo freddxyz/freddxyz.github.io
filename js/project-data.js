@@ -3,7 +3,7 @@ const projectDetails = {
     opticWithRangefinder: {
         description: 'Optical device that combines a laser rangefinder with an IMU to provide accurate targeting at any distance or orientation. ',
         implementationDetails: '100mm focal length plano convex lens from EISCO used as the collimator, plus an acrylic combiner. 940nm IR Rangefinder ~30m range with UART. ESP32 main computer with wifi OTA updates while the device is assembled. I tested multiple films / coatings for the combiner to try to minimize reflections while getting the best clarity out of the display.',
-        date: '',
+        date: '2025',
         link: ''
     },
     ubnlPipSat: {
