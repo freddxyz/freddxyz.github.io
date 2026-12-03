@@ -158,7 +158,7 @@ body {
 
 .showcase-container {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     width: 100%;
 }
 
@@ -176,15 +176,26 @@ body {
     transform: scale(0.95);
 }
 
+@property --highlight-border-angle {
+    syntax: "<angle>";
+    initial-value: 0deg;
+    inherits: false;
+}
+
+@keyframes rotate-highlight-border {
+    to { --highlight-border-angle: 360deg; }
+}
+
 .card-title {
-    font-size: 2rem;
+    font-size: clamp(1rem, 1.6vw, 2rem);
     text-align: center;
     border-bottom: 2px solid var(--primary-color);
 }
 
 .showcase-card img {
     max-width: 100%;
-    height: 20vw;
+    aspect-ratio: 4 / 3;
+    height: auto;
     object-fit: cover;
     width: 100%;
     border-radius: 16px;
@@ -226,6 +237,14 @@ body {
 
 .link-wrap {
     text-decoration: none;
+}
+
+@media (min-width: 1100px) {
+    .showcase-container { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+@media (min-width: 1500px) {
+    .showcase-container { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
 
 @media only screen and (max-width: 800px) {
@@ -310,13 +329,15 @@ body {
     }
     .showcase-container {
         display: grid;
-        grid-template-columns: 1fr;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
         width: 100%;
     }
     .canvas-cover {
         margin: 20px;
         font-size: 16px;
     }
+    .project-card { padding: 10px; }
+    .project-card .card-title { font-size: clamp(.9rem, 3vw, 1.25rem); }
 }
 
 /* Project details */
@@ -368,6 +389,19 @@ body {
     font-family: 'Open Sans', sans-serif;
     box-shadow: 0 25px 70px rgba(0, 0, 0, .6);
 }
+/* The gradient is clipped to the border; the dialog interior stays solid. */
+.project-dialog.highlighted-dialog {
+    border: 3px solid transparent;
+    background:
+        linear-gradient(rgb(22, 22, 22), rgb(22, 22, 22)) padding-box,
+        conic-gradient(from var(--highlight-border-angle), #e22323 0 25%, #fff 25% 50%, #e22323 50% 75%, #fff 75% 100%) border-box;
+    animation: rotate-highlight-border 5s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .project-dialog.highlighted-dialog { animation: none; }
+}
+
 .project-dialog h2 { font-size: 2rem; text-align: center; margin: .2em 40px .7em; padding-bottom: .35em; border-bottom: 2px solid var(--primary-color); }
 .project-dialog h3 { font-size: 1.1rem; margin-bottom: .3em; }
 .project-dialog p { line-height: 1.55; }

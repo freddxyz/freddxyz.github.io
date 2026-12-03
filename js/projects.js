@@ -1,5 +1,7 @@
 const placeholder = 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.';
 const projectDetails = {
+    ubnlPipSat: { date: '2025-Present', link: '' },
+    goalsTrackerBwt: { date: '2026-Present', link: '' },
     avionicsbay2: { date: '2024-2025', link: '' },
     robot2: { date: '2022-2024', link: '' },
     foethumbnail: { date: '2020-Present', link: 'https://www.roblox.com/games/5477980027/Fate-of-Exodus' },
@@ -19,6 +21,7 @@ function openProject(card) {
     const details = projectDetails[card.dataset.project];
     if (!details) return;
     opener = card;
+    dialog.classList.toggle('highlighted-dialog', Boolean(card.closest('.highlighted-projects')));
     document.getElementById('project-dialog-title').textContent = card.querySelector('.card-title').textContent;
     document.getElementById('project-dialog-date').textContent = details.date;
     document.getElementById('project-dialog-description-text').textContent = placeholder;
